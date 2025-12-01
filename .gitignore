@@ -1,0 +1,32 @@
+# Binaries
+*.exe
+bin/
+
+# Test results
+*.csv
+benchmark-*.csv
+coldbench-*.csv
+
+# Environment files (keep templates)
+.env
+
+# Dependencies
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Docker volumes
+localstack-data/
+
+# Go
+go.work
